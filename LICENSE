@@ -1,0 +1,9 @@
+ROS message packages use the MIT License in LICENSES/MIT.txt, except for
+scout_msgs, which uses the BSD 3-Clause License in
+LICENSES/westonrobot-scout_ros-LICENSE.txt.
+
+New XGC packaging checks and release automation are covered by
+LICENSES/LicenseRef-XGC-NonCommercial-1.0.txt. This designation applies
+only to those additions. Existing permissions remain unchanged.
+
+See NOTICE for attributions.

@@ -1,0 +1,9 @@
+The nine XGC ROS message families use
+the MIT License. Copyright (c) 2026 XGC Team. See LICENSES/MIT.txt.
+
+scout_msgs originates from https://github.com/westonrobot/scout_ros.
+Copyright (c) 2019 Ruixiang Du (rdu), 2020 WestonRobot.
+See LICENSES/westonrobot-scout_ros-LICENSE.txt for the BSD 3-Clause terms.
+
+New XGC packaging checks and release automation use the license specified in LICENSE.
+They do not change the licenses of the ROS packages.

@@ -4,7 +4,7 @@
   <version>0.2.0</version>
   <description>ROS messages for XGC2 convex geometry templates and obstacle instances.</description>
 
-  <maintainer email="apt@xgroundcontrol.com">XGroundControl</maintainer>
+  <maintainer email="apt@xgroundcontrol.com">XGroundControl Maintainers</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>catkin</buildtool_depend>

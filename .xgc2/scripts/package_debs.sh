@@ -307,7 +307,7 @@ Version: ${VERSION}
 Section: misc
 Priority: optional
 Architecture: ${ARCH}
-Maintainer: XGC <apt@xgroundcontrol.com>
+Maintainer: XGroundControl Maintainers <apt@xgroundcontrol.com>
 Depends: $(deb_depends_for_ros_package "${ros_package}")
 Description: $(deb_description_for_ros_package "${ros_package}")
 EOF
@@ -369,7 +369,7 @@ Version: ${VERSION}
 Section: misc
 Priority: optional
 Architecture: ${ARCH}
-Maintainer: XGC <apt@xgroundcontrol.com>
+Maintainer: XGroundControl Maintainers <apt@xgroundcontrol.com>
 Depends: ${aggregate_depends}
 Description: XGC2 aggregate ROS1 message interface package
 EOF

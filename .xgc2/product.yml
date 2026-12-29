@@ -112,8 +112,8 @@ ownership:
 release:
   ref: main
   apt_versions:
-    bionic: 2.0.0-3
-    focal: 2.0.0-3
+    bionic: 2.0.0-4
+    focal: 2.0.0-4
   repository: XGroundControl/xgc-ros-msgs
 ros:
   distro: melodic,noetic
@@ -149,4 +149,4 @@ usage:
     rospack find ugv_reset_msgs
 
     '
-version: 2.0.0-3
+version: 2.0.0-4

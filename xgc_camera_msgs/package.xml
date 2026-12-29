@@ -4,7 +4,7 @@
   <version>1.2.0</version>
   <description>Shared encoded-camera timing and stream metadata interfaces for XGC2.</description>
 
-  <maintainer email="apt@xgroundcontrol.com">XGroundControl</maintainer>
+  <maintainer email="apt@xgroundcontrol.com">XGroundControl Maintainers</maintainer>
   <license>MIT</license>
 
   <buildtool_depend>catkin</buildtool_depend>

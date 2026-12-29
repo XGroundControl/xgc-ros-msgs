@@ -1,0 +1,77 @@
+{
+  "schema": "xgc.interfaces.v1",
+  "owner": "xgc-ros-msgs",
+  "provides": [
+    {
+      "id": "ros1.rigid-state.noetic",
+      "major": 1,
+      "definition": "rigid_state_estimator_msgs/msg/RigidStateEstimate.msg",
+      "test": ".xgc2/scripts/check_family_installed.sh",
+      "artifact": "ros-noetic-xgc-estimator-rigid-state-msgs"
+    },
+    {
+      "id": "ros1.multirotor-reference.noetic",
+      "major": 1,
+      "definition": "multirotor_reference_trajectory_msgs/msg/AnalyticReference.msg",
+      "test": ".xgc2/scripts/check_family_installed.sh",
+      "artifact": "ros-noetic-xgc-multirotor-reference-trajectory-msgs"
+    },
+    {
+      "id": "ros1.unicycle-reference.noetic",
+      "major": 1,
+      "definition": "unicycle_reference_trajectory_msgs/msg/AnalyticReference.msg",
+      "test": ".xgc2/scripts/check_family_installed.sh",
+      "artifact": "ros-noetic-xgc-unicycle-reference-trajectory-msgs"
+    },
+    {
+      "id": "ros1.px4-controller.noetic",
+      "major": 1,
+      "definition": "px4_multirotor_controller_msgs/msg/NmpcDebugSample.msg",
+      "test": ".xgc2/scripts/check_family_installed.sh",
+      "artifact": "ros-noetic-xgc-px4-multirotor-controller-msgs"
+    },
+    {
+      "id": "ros1.ugv-reset.noetic",
+      "major": 1,
+      "definition": "ugv_reset_msgs/msg/ResetSession.msg",
+      "test": ".xgc2/scripts/check_family_installed.sh",
+      "artifact": "ros-noetic-xgc-ugv-reset-msgs"
+    },
+    {
+      "id": "ros1.geometry.noetic",
+      "major": 1,
+      "definition": "xgc2_geometry_msgs/msg/SceneSnapshot.msg",
+      "test": ".xgc2/scripts/check_geometry_installed.sh",
+      "artifact": "ros-noetic-xgc-geometry-msgs"
+    },
+    {
+      "id": "ros1.scout.noetic",
+      "major": 1,
+      "definition": "scout_msgs/msg/ScoutStatus.msg",
+      "test": ".xgc2/scripts/check_scout_installed.sh",
+      "artifact": "ros-noetic-scout-msgs"
+    },
+    {
+      "id": "ros1.scout.melodic",
+      "major": 1,
+      "definition": "scout_msgs/msg/ScoutStatus.msg",
+      "test": ".xgc2/scripts/check_scout_installed.sh",
+      "artifact": "ros-melodic-scout-msgs"
+    },
+    {
+      "id": "ros1.camera.noetic",
+      "major": 1,
+      "definition": "xgc_camera_msgs/msg/FrameTiming.msg",
+      "test": ".xgc2/scripts/check_family_installed.sh",
+      "artifact": "ros-noetic-xgc-camera-msgs"
+    },
+    {
+      "id": "ros1.camera.melodic",
+      "major": 1,
+      "definition": "xgc_camera_msgs/msg/FrameTiming.msg",
+      "test": ".xgc2/scripts/check_family_installed.sh",
+      "artifact": "ros-melodic-xgc-camera-msgs"
+    }
+  ],
+  "consumes": []
+}

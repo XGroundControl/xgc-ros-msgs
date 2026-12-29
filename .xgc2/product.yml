@@ -1,0 +1,152 @@
+apt:
+  depends:
+  - ros-melodic-message-runtime
+  - ros-melodic-std-msgs
+  - ros-melodic-geometry-msgs
+  - ros-noetic-message-runtime
+  - ros-noetic-std-msgs
+  - ros-noetic-geometry-msgs
+  distribution: bionic,focal
+  install:
+  - ros-melodic-xgc-ros-msgs
+  - ros-noetic-xgc-ros-msgs
+  package_distributions:
+    ros-melodic-scout-msgs:
+    - bionic
+    ros-melodic-xgc-camera-msgs:
+    - bionic
+    ros-melodic-xgc-estimator-hover-thrust-msgs:
+    - bionic
+    ros-melodic-xgc-estimator-rigid-state-msgs:
+    - bionic
+    ros-melodic-xgc-geometry-msgs:
+    - bionic
+    ros-melodic-xgc-multirotor-reference-trajectory-msgs:
+    - bionic
+    ros-melodic-xgc-px4-multirotor-controller-msgs:
+    - bionic
+    ros-melodic-xgc-ros-msgs:
+    - bionic
+    ros-melodic-xgc-state-machine-msgs:
+    - bionic
+    ros-melodic-xgc-ugv-reset-msgs:
+    - bionic
+    ros-melodic-xgc-unicycle-reference-trajectory-msgs:
+    - bionic
+    ros-noetic-scout-msgs:
+    - focal
+    ros-noetic-xgc-camera-msgs:
+    - focal
+    ros-noetic-xgc-estimator-hover-thrust-msgs:
+    - focal
+    ros-noetic-xgc-estimator-rigid-state-msgs:
+    - focal
+    ros-noetic-xgc-geometry-msgs:
+    - focal
+    ros-noetic-xgc-multirotor-reference-trajectory-msgs:
+    - focal
+    ros-noetic-xgc-px4-multirotor-controller-msgs:
+    - focal
+    ros-noetic-xgc-ros-msgs:
+    - focal
+    ros-noetic-xgc-state-machine-msgs:
+    - focal
+    ros-noetic-xgc-ugv-reset-msgs:
+    - focal
+    ros-noetic-xgc-unicycle-reference-trajectory-msgs:
+    - focal
+  packages:
+  - ros-melodic-xgc-camera-msgs
+  - ros-melodic-xgc-state-machine-msgs
+  - ros-melodic-xgc-estimator-hover-thrust-msgs
+  - ros-melodic-xgc-estimator-rigid-state-msgs
+  - ros-melodic-xgc-multirotor-reference-trajectory-msgs
+  - ros-melodic-xgc-px4-multirotor-controller-msgs
+  - ros-melodic-xgc-unicycle-reference-trajectory-msgs
+  - ros-melodic-xgc-geometry-msgs
+  - ros-melodic-scout-msgs
+  - ros-melodic-xgc-ugv-reset-msgs
+  - ros-melodic-xgc-ros-msgs
+  - ros-noetic-xgc-camera-msgs
+  - ros-noetic-xgc-state-machine-msgs
+  - ros-noetic-xgc-estimator-hover-thrust-msgs
+  - ros-noetic-xgc-estimator-rigid-state-msgs
+  - ros-noetic-xgc-multirotor-reference-trajectory-msgs
+  - ros-noetic-xgc-px4-multirotor-controller-msgs
+  - ros-noetic-xgc-unicycle-reference-trajectory-msgs
+  - ros-noetic-xgc-geometry-msgs
+  - ros-noetic-scout-msgs
+  - ros-noetic-xgc-ugv-reset-msgs
+  - ros-noetic-xgc-ros-msgs
+id: xgc-ros-msgs
+kind: ros1-apt
+name: ROS1 Messages
+ownership:
+  paths:
+  - /opt/ros/melodic/share/xgc_camera_msgs
+  - /opt/ros/melodic/share/state_machine_msgs
+  - /opt/ros/melodic/share/hover_thrust_estimator_msgs
+  - /opt/ros/melodic/share/rigid_state_estimator_msgs
+  - /opt/ros/melodic/share/multirotor_reference_trajectory_msgs
+  - /opt/ros/melodic/share/px4_multirotor_controller_msgs
+  - /opt/ros/melodic/share/unicycle_reference_trajectory_msgs
+  - /opt/ros/melodic/share/xgc2_geometry_msgs
+  - /opt/ros/melodic/include/xgc2_geometry_msgs
+  - /opt/ros/melodic/share/scout_msgs
+  - /opt/ros/melodic/include/scout_msgs
+  - /opt/ros/melodic/share/ugv_reset_msgs
+  - /opt/ros/melodic/include/ugv_reset_msgs
+  - /opt/ros/noetic/share/xgc_camera_msgs
+  - /opt/ros/noetic/share/state_machine_msgs
+  - /opt/ros/noetic/share/hover_thrust_estimator_msgs
+  - /opt/ros/noetic/share/rigid_state_estimator_msgs
+  - /opt/ros/noetic/share/multirotor_reference_trajectory_msgs
+  - /opt/ros/noetic/share/px4_multirotor_controller_msgs
+  - /opt/ros/noetic/share/unicycle_reference_trajectory_msgs
+  - /opt/ros/noetic/share/xgc2_geometry_msgs
+  - /opt/ros/noetic/include/xgc2_geometry_msgs
+  - /opt/ros/noetic/share/scout_msgs
+  - /opt/ros/noetic/include/scout_msgs
+  - /opt/ros/noetic/share/ugv_reset_msgs
+  - /opt/ros/noetic/include/ugv_reset_msgs
+release:
+  ref: main
+  apt_versions:
+    bionic: 2.0.0-3
+    focal: 2.0.0-3
+  repository: XGroundControl/xgc-ros-msgs
+ros:
+  distro: melodic,noetic
+  packages:
+  - xgc_camera_msgs
+  - state_machine_msgs
+  - hover_thrust_estimator_msgs
+  - rigid_state_estimator_msgs
+  - multirotor_reference_trajectory_msgs
+  - px4_multirotor_controller_msgs
+  - unicycle_reference_trajectory_msgs
+  - scout_msgs
+  - xgc2_geometry_msgs
+  - ugv_reset_msgs
+schema: xgc2.product.v1
+summary: Shared ROS1 message interfaces for XGC2 components.
+usage:
+  install: 'sudo apt update
+
+    sudo apt install ros-melodic-xgc-ros-msgs
+
+    sudo apt install ros-noetic-xgc-ros-msgs
+
+    '
+  smoke_test: 'rospack find state_machine_msgs
+
+    rospack find xgc_camera_msgs
+
+    rospack find hover_thrust_estimator_msgs
+
+    rospack find rigid_state_estimator_msgs
+
+    rospack find ugv_reset_msgs
+
+    '
+version: 2.0.0-3
